@@ -1,0 +1,70 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# User-specific stuff
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+
+# Generated files
+out/
+build/
+target/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/timing.properties
+!**/src/main/**/mvnw
+!**/src/test/**/mvnw
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Java
+*.jar
+*.war
+*.ear
+
+# JetBrains specific
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/artifacts/
+.idea/deploymentTargetDropDown.xml
+
+# Environment or local run configs
+*.env
+*.local
+.idea/runConfigurations/
+
+# IntelliJ caches
+.idea/caches/
+.idea/assetWizardSettings.xml
+.idea/workspace.xml
+.idea/httpRequests/
+
+# Optional: if using Node.js in project
+node_modules/
+
+# Optional: if using Python in project
+venv/
+__pycache__/
+*.pyc
+
+# Optional: if using Spring Boot
+*.pid
